@@ -6,7 +6,7 @@
 
 These repositories are basic sample code and do not relect the full capabilities of my work. More advanced code is restricted from public view due to client confidentiality agreements.
 
-#### Laravel API sample code
+### Laravel API sample code
 
 Links
 - [repository](https://github.com/kashbhatti/expenxive_sample)
@@ -29,7 +29,7 @@ Features
 - Filament Admin
 - Middleware
 
-#### Laravel Dating App
+### Laravel Dating App
 
 Links
 - [demo](https://dating-app.uk/)
@@ -47,7 +47,7 @@ Features
 - AWS hosting with CloudFlare CDN, DNS and SSL
 - AI assisted development with Claude, Junie and CoPilot
 
-#### Laravel React Chat App
+### Laravel React Chat App
 
 Links
 - [demo](https://chat.preview1.co.uk/)
@@ -60,7 +60,7 @@ Features
 - AWS hosting with CloudFlare CDN, DNS and SSL
 - AI assisted coding with Claude and CoPilot
 
-#### Symfony with Vue Todo App
+### Symfony with Vue Todo App
 
 Links
 - [demo](https://todo.preview1.co.uk/)
@@ -73,7 +73,7 @@ Features
 - Unit tests built with Pest 5
 - AI assisted coding with Claude and CoPilot
 
-#### Laravel with Vue search
+### Laravel with Vue search
 
 Links
 - [demo](https://search.preview1.co.uk/)
