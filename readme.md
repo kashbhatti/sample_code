@@ -32,7 +32,7 @@ Features
 ### Laravel Dating App
 
 Links
-- [demo](https://dating-app.uk/)
+- [demo](https://dating.preview1.co.uk/)
 - [repository](https://github.com/kashbhatti/dating_laravel_old)
 
 Features
